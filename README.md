@@ -14,8 +14,6 @@ CS student with a strong passion for design and coding. <br><br>I create complet
 ![](https://github-contributor-stats.vercel.app/api?username=amirxghz&limit=5&theme=vue-dark&combine_all_yearly_contributions=true)
 
 ---
-[![](https://komarev.com/ghpvc/?username=amirxghz&icon=0&color=0)](https://visitcount.itsvg.in)
-
  https://amir-ghouzlani.it
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
