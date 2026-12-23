@@ -2,7 +2,7 @@
 CS student with a strong passion for design and coding. <br><br>I create complete and consistent visual identities, develop software solutions, and I'm driven by determination to achieve my goals.
 
 ## 🌐 Socials:
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/amirxghz) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/amirxghz) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:amirxghz@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-ffb3d9?logo=googlechrome&logoColor=black)](https://amir-ghouzlani.it)
+[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/amirxghz) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/amirxghz) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:amirxghz@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-ffb3d9?logo=googlechrome&logoColor=black)](https://www.amir-ghouzlani.it/)
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=amirxghz&theme=catppuccin_mocha&hide_border=false&include_all_commits=true&count_private=true&show_icons=true)<br/>
